@@ -1,0 +1,45 @@
+# GenIE Wildfire Smoke Dispersion Analysis
+# Python Dependencies
+
+# Database
+psycopg2-binary>=2.9.0
+sqlalchemy>=1.4.0
+
+# Geospatial
+shapely>=2.0.0
+pyproj>=3.3.0
+geopandas>=0.12.0
+
+# Scientific Computing
+numpy>=1.21.0
+pandas>=1.4.0
+scipy>=1.8.0
+
+# Data Processing
+netCDF4>=1.5.8  # For reading WRF output files
+xarray>=2022.3.0  # For NetCDF handling
+h5py>=3.6.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2022.1
+
+# Logging and Configuration
+pyyaml>=6.0
+toml>=0.10.2
+
+# Optional: For visualization in notebooks
+# matplotlib>=3.5.0
+# cartopy>=0.20.0
+# plotly>=5.6.0
+
+# Optional: For Jupyter notebook support
+# jupyter>=1.0.0
+# ipython>=8.0.0
+# ipykernel>=6.9.0
+
+# Development/Testing (optional)
+# pytest>=7.0.0
+# pytest-cov>=3.0.0
+# black>=22.1.0
+# flake8>=4.0.0
